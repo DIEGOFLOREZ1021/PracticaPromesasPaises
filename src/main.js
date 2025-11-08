@@ -17,19 +17,21 @@ function getIdFromButton(){
     return id;
 }
 
-async function mostrarPais(id){
+function mostrarPais(id){
     console.log("-----------------------------");
     console.log("Llamada a la funcion MOSTRAR PAIS" );
     console.log("-----------------------------");
-
-    try{
-        const pais = await getPais(id);
-        console.log(pais,'empleado');
-        salida.textContent = 'El pais buscado es: '+pais;
-    }catch(error){
-        console.log(error,'ERROR');
-        salida.textContent=error;
-    }
+    getPais(id)
+        .then((pais)=>{
+            console.log("PROMISE RESOLVE, PASO POR EL THEN");
+            console.log(pais,'empleado');
+            salida.textContent = 'El pais buscado es: '+pais;
+        })
+        .catch((error)=>{
+            console.log("PROMISE REJECT, PASO POR EL CATCH");
+            console.log(error,'ERROR');
+            salida.textContent=error;
+        })
 }
 
 btn.addEventListener("click",()=>{
