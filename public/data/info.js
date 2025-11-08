@@ -15,3 +15,21 @@ export const paises = [{
     "Nombre":'Venezuela'
 }
 ]
+
+export const regiones = [{
+    "id":1,
+    "Nombre":'America Latina'
+},{
+    "id":2,
+    "Nombre":'Europa'
+},{
+    "id":3,
+    "Nombre":'Asia'
+},{
+    "id":4,
+    "Nombre":'Africa'
+},{
+    "id":5,
+    "Nombre":'Oceania'
+}
+]
