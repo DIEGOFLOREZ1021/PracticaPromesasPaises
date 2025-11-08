@@ -1,19 +1,19 @@
-import { empleados } from "../../public/data/info.js";
+import { paises } from "../../public/data/info.js";
 
-export function getEmpleado(id){
+export function getPais(id){
     console.log("-----------------------------");
-    console.log("Llamada a la funcion GET EMPLEADO" );
+    console.log("Llamada a la funcion GET PAIS" );
     console.log("-----------------------------");
 
     const promesa = new Promise((resolve, reject)=>{
         //VAMOS A SIMULAR LA LATENCIA DE UNA PETICCION AÑADIENDO DELAY CON SETIMEOUT
         setTimeout(()=>{
-            const empleado = empleados.find(emp => emp.id === id)?.nombre;
+            const pais = paises.find(p => p.id === id)?.Nombre;
 
-            if(empleado){
-                resolve(empleado);
+            if(pais){
+                resolve(pais);
             }else{
-                reject('Empleado con id' +id+' no existe');
+                reject('Pais con id:' +id+' no existe');
             }
         },800);
     });

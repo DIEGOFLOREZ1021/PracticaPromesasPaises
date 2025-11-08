@@ -1,23 +1,17 @@
-export const empleados = [{
+export const paises = [{
     "id":1,
-    "nombre":"Juan"
+    "Nombre":'Colombia'
 },{
     "id":2,
-    "nombre":"Edu"
+    "Nombre":'Mexico'
 },{
     "id":3,
-    "nombre":"Laura"
-}
-]
-
-export const salarios = [{
-    "id":1,
-    "salario":1000
+    "Nombre":'Argentina'
 },{
-    "id":2,
-    "salario":2000
+    "id":4,
+    "Nombre":'Peru'
 },{
-    "id":3,
-    "salario":3000
+    "id":5,
+    "Nombre":'Venezuela'
 }
 ]
